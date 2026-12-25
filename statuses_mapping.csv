@@ -1,0 +1,137 @@
+status,status_group,count
+Finished,finished,8266
++1 Lap,finished,3849
+Engine,dnf,1991
++2 Laps,finished,1591
+Accident,dnf,1038
+Collision,dnf,833
+Gearbox,dnf,799
+Spun off,dnf,787
++3 Laps,finished,731
+Lapped,finished,443
+Suspension,dnf,427
++4 Laps,finished,403
+Retired,dnf,336
+Transmission,dnf,319
+Electrical,dnf,315
+Brakes,dnf,248
+Withdrew,dns,245
++5 Laps,finished,221
+Clutch,dnf,211
+Not classified,dnf,172
+Fuel system,dnf,154
++6 Laps,finished,153
+Disqualified,dq,153
+Turbo,dnf,146
+Hydraulics,dnf,138
+Overheating,dnf,127
+Ignition,dnf,126
+Oil leak,dnf,121
+Throttle,dnf,110
+Out of fuel,dnf,100
+Halfshaft,dnf,99
++7 Laps,finished,99
+Wheel,dnf,87
+Oil pressure,dnf,86
+Fuel pump,dnf,65
+Differential,dnf,60
+Tyre,dnf,54
+Handling,dnf,53
++8 Laps,finished,52
+Fuel leak,dnf,48
+Steering,dnf,47
+Collision damage,dnf,47
+Radiator,dnf,42
+Power Unit,dnf,41
+Puncture,dnf,41
++9 Laps,finished,37
+Wheel bearing,dnf,35
+Injection,dnf,35
+Fuel pressure,dnf,34
++10 Laps,finished,32
+Alternator,dnf,31
+Water leak,dnf,31
+Physical,dnf,31
+Exhaust,dnf,30
+Chassis,dnf,29
+Mechanical,dnf,28
+Driveshaft,dnf,25
+Magneto,dnf,22
+Axle,dnf,21
+Heat shield fire,dnf,19
+Did not start,dns,18
++11 Laps,finished,17
+Battery,dnf,17
+Power loss,dnf,14
+Distributor,dnf,14
+Oil pump,dnf,14
+Injury,dnf,13
+Oil pipe,dnf,12
++12 Laps,finished,12
++13 Laps,finished,12
++14 Laps,finished,12
+Broken wing,dnf,11
+Electronics,dnf,11
+Driver unwell,dnf,10
+Vibrations,dnf,10
++15 Laps,finished,9
+Rear wing,dnf,9
+Wheel nut,dnf,9
+Water pressure,dnf,8
+Excluded,dnf,8
++16 Laps,finished,7
+Water pump,dnf,7
+Injured,dnf,7
++17 Laps,finished,7
+Front wing,dnf,5
+ERS,dnf,5
+Supercharger,dnf,5
+Technical,dnf,4
+Fuel,dnf,4
++24 Laps,finished,4
++18 Laps,finished,4
++19 Laps,finished,4
+Pneumatics,dnf,4
+Spark plugs,dnf,3
+Fatal accident,dnf,3
++25 Laps,finished,3
+Fuel pipe,dnf,3
+Wheel rim,dnf,3
+Water pipe,dnf,3
+Undertray,dnf,3
+Fire,dnf,3
++22 Laps,finished,2
+Drivetrain,dnf,2
+Damage,dnf,2
+Track rod,dnf,2
+Stalled,dnf,2
+Safety concerns,dnf,2
+Oil line,dnf,2
+Fuel rig,dnf,2
+Safety,dnf,2
+Illness,dnf,2
+Engine fire,dnf,1
+Engine misfire,dnf,1
++30 Laps,finished,1
++26 Laps,finished,1
++29 Laps,finished,1
++46 Laps,finished,1
++44 Laps,finished,1
+Brake duct,dnf,1
+CV joint,dnf,1
++23 Laps,finished,1
++21 Laps,finished,1
+Eye injury,dnf,1
+Driver Seat,dnf,1
+Debris,dnf,1
+Crankshaft,dnf,1
+Cooling system,dnf,1
++20 Laps,finished,1
++42 Laps,finished,1
+Launch control,dnf,1
+Not restarted,dnf,1
+Seat,dnf,1
+Safety belt,dnf,1
+Refuelling,dnf,1
+Underweight,dnf,1
+Tyre puncture,dnf,1
